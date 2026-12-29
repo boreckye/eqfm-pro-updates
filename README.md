@@ -7,9 +7,8 @@ EQ File Manager is a two-panel file manager for Windows, with a Linux version fo
 
 ## Download
 
-Download the program from [eqfm-lite](https://github.com/boreckye/eqfm-lite/releases/latest), where the
-[manual](https://github.com/boreckye/eqfm-lite/blob/main/docs/manual.md) and the
-[version history](https://github.com/boreckye/eqfm-lite/blob/main/CHANGELOG.md) are too.
+Download the program from its website, [eqfm.flyasp.net](https://eqfm.flyasp.net/en/download). The [manual](https://eqfm.flyasp.net/en/manual) and the
+[version history](https://eqfm.flyasp.net/en/history) are there too.
 
 On Windows it has everything from PRO for the first 30 days (some plugins only with a license), then it stays free as LITE,
 for business use too. The Linux version runs only with a PRO license. The sale of PRO licenses is being prepared.
@@ -38,7 +37,6 @@ Each package is checked against the signed announcement before it is installed.
 
 ---
 
-**Česky:** Program stáhnete z [eqfm-lite](https://github.com/boreckye/eqfm-lite/releases/latest), je tam i
-[český návod](https://github.com/boreckye/eqfm-lite/blob/main/docs/manual.cs.md). Chyby, nápady a dotazy pište do
+**Česky:** Program stáhnete [z webu](https://eqfm.flyasp.net/cs/download), je tam i [český návod](https://eqfm.flyasp.net/cs/manual). Chyby, nápady a dotazy pište do
 [Issues](https://github.com/boreckye/eqfm-pro-updates/issues), klidně česky. Bezpečnostní problémy hlaste jen
 [soukromým formulářem](https://github.com/boreckye/eqfm-pro-updates/security/advisories/new). Projekt je ve vývoji, důležitá data si zálohujte.
